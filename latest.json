@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package": "kr.workbibleman.app",
-  "versionCode": 20,
-  "versionName": "0.9.3-dev",
-  "notes": "앱 이름을 L.A.W- 새언약으로 변경했습니다. 화면을 끄거나 다른 앱을 사용해도 말씀을 계속 듣고, 재생 알림에서 일시정지·이어 듣기·정지할 수 있습니다. 기존 읽기 화면을 백업하고 본문 중심 개선안을 비교·선택하도록 추가했습니다. 제미나이 음성 오호출을 줄이기 위한 Hey Google 설정 안내도 넣었습니다.",
-  "size": 6852316,
-  "sha256": "4f8a56c26e74325896191de540d9ba5b6713b7851b8086a3b354d80092621a1d",
-  "apkUrl": "https://github.com/tarotbear/work-bible-man-updates/releases/download/v0.9.3-dev/work-bible-man.apk"
+  "versionCode": 21,
+  "versionName": "0.9.4-dev",
+  "notes": "부분 쓰기와 전체 쓰기에서 작성하던 답안을 보존합니다. 틀린 글자(오자), 빠진 글자(탈자), 더 쓴 글자(첨자)를 구분해 보여 줍니다. 성경 읽기 화면의 버튼을 누르기 쉽게 키웠습니다.",
+  "size": 6854620,
+  "sha256": "58883e5608fc2b26abd1475e704d0ae14c70d65bc71d52bc430d4596f5b39a36",
+  "apkUrl": "https://github.com/tarotbear/work-bible-man-updates/releases/download/v0.9.4-dev/work-bible-man.apk"
 }

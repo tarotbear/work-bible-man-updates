@@ -1,0 +1,27 @@
+name: Publish staged app update
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/staged-release/current/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publish-staged-update
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: android-actions/setup-android@v4
+      - name: Install APK signature verifier
+        run: sdkmanager 'build-tools;35.0.0'
+      - name: Verify signed APK, publish release and update feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/publish_staged.sh

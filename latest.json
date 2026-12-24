@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package": "kr.workbibleman.app",
-  "versionCode": 28,
-  "versionName": "0.9.9",
-  "notes": "개역한글판 난하주 1,802개를 넣었습니다. 본문의 작은 번호를 누르면 이름의 뜻, 원문의 뜻, 인용한 구약 말씀의 출처가 나옵니다. 번호는 설정에서 감출 수 있고, 암기와 시험에는 나오지 않습니다. 시편에는 다윗의 시 같은 표제를 넣었습니다. 자료: 대한성서공회 성경전서 개역한글판. 학습 기록과 책갈피는 그대로 유지됩니다.",
-  "size": 10656471,
-  "sha256": "5a3254a3f5f10ab2edd63da087fde20cfacc20e9dea36cea9242b0859edbf320",
-  "apkUrl": "https://github.com/tarotbear/work-bible-man-updates/releases/download/v0.9.9/work-bible-man.apk"
+  "versionCode": 29,
+  "versionName": "0.9.10",
+  "notes": "성경을 진짜 책처럼 넘기며 읽습니다. 장이 끊기지 않고 이어지며 쪽 번호가 있고, 종이가 휘면서 손가락을 따라 넘어갑니다. 듣기는 읽던 쪽을 그대로 두고 아래에 재생 단추만 나옵니다. 구절검색과 책갈피도 같은 모양으로 맞췄습니다. 예전처럼 아래로 내려 읽으려면 화면 위의 '가'를 눌러 '내려 읽기'를 고르세요. 넘기는 효과는 설정에서 끌 수 있습니다. 학습 기록과 책갈피는 그대로 유지됩니다.",
+  "size": 10662627,
+  "sha256": "d102d6cb1f74104b3aec1d33900a31f6a53f783e5185cf69616be83a176805e3",
+  "apkUrl": "https://github.com/tarotbear/work-bible-man-updates/releases/download/v0.9.10/work-bible-man.apk"
 }

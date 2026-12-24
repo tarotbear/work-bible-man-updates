@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "package": "kr.workbibleman.app",
-  "versionCode": 27,
-  "versionName": "0.9.8",
-  "notes": "낱말 뜻은 이제 같은 낱말을 빠르게 두 번 눌러야 나옵니다. 읽다가 실수로 눌러 사전이 뜨는 일을 줄였습니다. 두 쪽으로 볼 때 한 번 누르면 전처럼 그 절의 메뉴가 열립니다. 학습 기록과 책갈피는 그대로 유지됩니다.",
-  "size": 10622841,
-  "sha256": "64ad6356eef6b1f7a82f650d21fa2792b117f2935a7f136c628a5a8302cc4484",
-  "apkUrl": "https://github.com/tarotbear/work-bible-man-updates/releases/download/v0.9.8/work-bible-man.apk"
+  "versionCode": 28,
+  "versionName": "0.9.9",
+  "notes": "개역한글판 난하주 1,802개를 넣었습니다. 본문의 작은 번호를 누르면 이름의 뜻, 원문의 뜻, 인용한 구약 말씀의 출처가 나옵니다. 번호는 설정에서 감출 수 있고, 암기와 시험에는 나오지 않습니다. 시편에는 다윗의 시 같은 표제를 넣었습니다. 자료: 대한성서공회 성경전서 개역한글판. 학습 기록과 책갈피는 그대로 유지됩니다.",
+  "size": 10656471,
+  "sha256": "5a3254a3f5f10ab2edd63da087fde20cfacc20e9dea36cea9242b0859edbf320",
+  "apkUrl": "https://github.com/tarotbear/work-bible-man-updates/releases/download/v0.9.9/work-bible-man.apk"
 }
